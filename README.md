@@ -1,40 +1,51 @@
-# Library Management System
+# 📚 Library Management System
 
-A CLI-based Java application to manage books in a library. It supports adding, removing, searching, and listing books with validation and clean prompts.
+A simple Java-based Library Management System to manage books via a clean command-line interface, showcasing object-oriented design and robust edge-case handling.
+
+## Overview
+
+This project implements core operations for a small library: adding books, preventing duplicates, removing books safely, and searching by title in a case-insensitive manner. It’s built as a single-file Java program to keep setup minimal and learning focused.
 
 ## Features
-- Add a book with title, author, and ISBN (prevents duplicate ISBNs)
-- Remove a book by ISBN
-- Search for a book by title (case-insensitive)
-- Display all books (graceful empty state)
 
-## Requirements
-- Java 8 or higher
-- Terminal/Command Prompt
-
-## How to run
-1. Compile:
-   javac LibraryManagementSystem.java
-2. Run:
-   java LibraryManagementSystem
-
-## Example interaction
---- Library Menu ---
-1. Add Book
-2. Remove Book
-3. Search Book
-4. Display All Books
-5. Exit
-Enter choice: 1
-Enter title: Java Basics
-Enter author: Nidhi
-Enter ISBN: 12323
-Book added successfully!
-
-## Edge cases verified
-- Duplicate ISBN is rejected
-- Removing from empty library prints "Book not found!"
-- Case-insensitive title search works
+- **Add books:** Store ISBN, title, and author.
+- **Duplicate protection:** Rejects repeated ISBNs.
+- **Safe removal:** Clear messages when a book is not found.
+- **Case-insensitive search:** Find books by title regardless of letter case.
+- **CLI flow:** Simple prompts and responses for quick testing.
 
 ## Project structure
-- LibraryManagementSystem.java — Book, Library, and main CLI classes in one file
+
+- **LibraryManagementSystem.java:** Contains `Book`, `Library`, and the main CLI.
+- **README.md:** Documentation and usage guide.
+
+## Example interaction
+
+## Edge cases verified
+
+- **Duplicate ISBN rejection:** Prevents data inconsistency.
+- **Empty library handling:** Graceful “Book not found!” messaging.
+- **Case-insensitive search:** Improves usability for CLI inputs.
+
+## How to run
+
+1. **Clone the repository:**
+2. **Navigate into the folder:**
+3. **Compile and run:**
+
+## Requirements
+
+- **Java:** JDK 8+ (recommended JDK 17).
+- **Terminal:** Any shell (PowerShell, bash, or CMD).
+- **Git (optional):** For cloning and contributions.
+
+## Future improvements
+
+- **Modularization:** Split classes into separate files.
+- **Persistence:** Integrate MySQL/NoSQL for data storage.
+- **GUI:** Build a basic Swing/JavaFX or web UI for ease of use.
+- **Analytics:** Add simple usage metrics and dashboards.
+
+## Author
+
+**Srinidhi Reddymula** — 2nd-year B.Tech Computer Science student, focused on Java, databases, and practical applications.
